@@ -29,7 +29,7 @@ try {
     });
   })
 } catch (error) {
-  console.log(error);
+  console.log("There was an error:", error);
 }
 
 
